@@ -1,0 +1,18 @@
+<resources>
+    <string name="app_name">BunkSmart</string>
+    <string name="nav_overview">Overview</string>
+    <string name="nav_daily_log">Daily Log</string>
+    <string name="nav_tools">Tools &amp; Backup</string>
+    <string name="overall_attendance">Overall Attendance</string>
+    <string name="target_attendance">Target Attendance</string>
+    <string name="what_if_predictor">What-If Predictor</string>
+    <string name="add_subject">Add Subject</string>
+    <string name="edit_subject">Edit Subject</string>
+    <string name="delete_subject">Delete Subject</string>
+    <string name="mark_present">+1 Present</string>
+    <string name="mark_absent">+1 Absent</string>
+    <string name="undo">Undo</string>
+    <string name="export_json">Export Data (JSON)</string>
+    <string name="import_json">Import Data (JSON)</string>
+    <string name="reset_all">Reset All</string>
+</resources>

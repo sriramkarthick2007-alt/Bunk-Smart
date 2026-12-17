@@ -1,0 +1,6 @@
+{
+  "name": "BunkSmart",
+  "description": "Smart college attendance tracker, bunk calculator, daily timetable log, and what-if predictor.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
